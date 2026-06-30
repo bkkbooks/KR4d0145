@@ -1,0 +1,407 @@
+canonical_identifier: bkk:krp/KR4d0145/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4d0145/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 浮溪集
+  date: '2015-09-11 10:11:50.784285'
+  source:
+    repository: kanripo
+    path: KR4d0145
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0145_000-WYG.yaml, hash: 'sha256:dd370c11c435f8ab1b31b843a18bc47ad7efa6bdc9cb496a62be7e697d0293d9'}
+  - {seq: 1, filename: KR4d0145_001-WYG.yaml, hash: 'sha256:b75b9e800c1730c0e92a5311c6f020f8b53126162f8963848b43ad75369826d5'}
+  - {seq: 2, filename: KR4d0145_002-WYG.yaml, hash: 'sha256:0f2cdb778abd5851cb420be358399d5e4638e8140eac5d21873f39358b083868'}
+  - {seq: 3, filename: KR4d0145_003-WYG.yaml, hash: 'sha256:4ff0318bb7a69acffb05853d5d93a52a9d282d7f5ebfe80fe2d5fc46cf494c56'}
+  - {seq: 4, filename: KR4d0145_004-WYG.yaml, hash: 'sha256:3084188e88f60dba37133d229d4389e06426df35ccd1a76973eea149a9c1a210'}
+  - {seq: 5, filename: KR4d0145_005-WYG.yaml, hash: 'sha256:c0d4b195efaaac322ca97409751ad2048a0e3b43e22b6de00d6aeccf584c9582'}
+  - {seq: 6, filename: KR4d0145_006-WYG.yaml, hash: 'sha256:5f20c44467ba87e9900acd23470881f894afb6d161913647861fa6aacfb224d1'}
+  - {seq: 7, filename: KR4d0145_007-WYG.yaml, hash: 'sha256:97d2c947fc0347a90e6e2f82ed9034ed87f4e98f6f7e9f0f86ae0aabaaddb653'}
+  - {seq: 8, filename: KR4d0145_008-WYG.yaml, hash: 'sha256:380cbd68ab10a9938b3e0a4cc5f37d35a5931730194bb5a5a1c063ac7ba16e70'}
+  - {seq: 9, filename: KR4d0145_009-WYG.yaml, hash: 'sha256:bcbc9f3672557a359dc34e630c5105a662dfa90d29916e6faeb4d3103e86195b'}
+  - {seq: 10, filename: KR4d0145_010-WYG.yaml, hash: 'sha256:b5581bf3c398ad6380d991a12daba40624664d0157574b8f9896279c42756776'}
+  - {seq: 11, filename: KR4d0145_011-WYG.yaml, hash: 'sha256:e6bf51648cd64398261a38b26c61444603ba666b30ae9d3e990294d3bf60a13c'}
+  - {seq: 12, filename: KR4d0145_012-WYG.yaml, hash: 'sha256:7b3dae16089efc60d2314f8024149de4582041118b42c6879ad097e24479154f'}
+  - {seq: 13, filename: KR4d0145_013-WYG.yaml, hash: 'sha256:c78ec20fda7af01ca7f33cbd0c52db78aa39df4ea157fa1e659861104c18d9c1'}
+  - {seq: 14, filename: KR4d0145_014-WYG.yaml, hash: 'sha256:6cf5733a8e0c411fcc9c319a4c3923bb4f3a2132bc533b93d1c3369133217599'}
+  - {seq: 15, filename: KR4d0145_015-WYG.yaml, hash: 'sha256:d8b202b9c85a179a76b74014bad3171fac4be74ce0b961b60da237418b99510c'}
+  - {seq: 16, filename: KR4d0145_016-WYG.yaml, hash: 'sha256:fce025e3861aa4b91614406f654ea3977d81a0991cdd12bc11652add69241e30'}
+  - {seq: 17, filename: KR4d0145_017-WYG.yaml, hash: 'sha256:41a8e23836f528a6a8ffa0a75d376726b260309c5ce1a7aa48dedea4f2539028'}
+  - {seq: 18, filename: KR4d0145_018-WYG.yaml, hash: 'sha256:6c3f06c7dda1ce62fe02ef798652c4c23c930bac9a59a1a0306f93649b3c4ff3'}
+  - {seq: 19, filename: KR4d0145_019-WYG.yaml, hash: 'sha256:17657ff8fd28e96c84c3f87abd04e705ac63a0d1766aca1753c05469338c3a09'}
+  - {seq: 20, filename: KR4d0145_020-WYG.yaml, hash: 'sha256:fa8995e861587c7b017651bf2bb887042fc04e9ce867bece015a1f0fc79122b1'}
+  - {seq: 21, filename: KR4d0145_021-WYG.yaml, hash: 'sha256:27f5444ca4d475b2ae69094b54562c41dfe7f1cda602753ece7f03a62f509cbd'}
+  - {seq: 22, filename: KR4d0145_022-WYG.yaml, hash: 'sha256:f2e83c755959c725ec31d5206e71d33b8f478d527c34456f759083e76e318d3e'}
+  - {seq: 23, filename: KR4d0145_023-WYG.yaml, hash: 'sha256:bd659db5e238ab1762eb3e79e317c2bae6433d4af177571fdd850cb09372cfed'}
+  - {seq: 24, filename: KR4d0145_024-WYG.yaml, hash: 'sha256:6000bff7737f324633a5f71221c3be1ff8b1db0ffa55a95059a41ca559f5cf36'}
+  - {seq: 25, filename: KR4d0145_025-WYG.yaml, hash: 'sha256:b1405a8543606f1bab9b1377514f3ea9fc3c4a22122a9678d557a81e4b13ffb0'}
+  - {seq: 26, filename: KR4d0145_026-WYG.yaml, hash: 'sha256:076b5f26cea6671c0185638199b5398628008cfb9c37937d76f8b791f4b4d4f2'}
+  - {seq: 27, filename: KR4d0145_027-WYG.yaml, hash: 'sha256:96ba13c5bae71c81c8d5d41079febae2c4fca2377dc668ef1d7908f57e364bf4'}
+  - {seq: 28, filename: KR4d0145_028-WYG.yaml, hash: 'sha256:15096d47ae243ea1acac8a1e97401f9c9f56dc011eedf26e2e0ceb5421815240'}
+  - {seq: 29, filename: KR4d0145_029-WYG.yaml, hash: 'sha256:c33f7e6b16c79d829ea2fc7e1df26cb1c4053acd7f71aa42c748c83d1f386b87'}
+  - {seq: 30, filename: KR4d0145_030-WYG.yaml, hash: 'sha256:639dda31932a8a26e7b7ccfc0b10aaa7b7fe2ddfbd117b76340939e42321edbf'}
+  - {seq: 31, filename: KR4d0145_031-WYG.yaml, hash: 'sha256:17c88d8acb5bdee4d6ff79486adfed5277994ccc18a42bb807bda19f0d407ba3'}
+  - {seq: 32, filename: KR4d0145_032-WYG.yaml, hash: 'sha256:6e9674ec0f70434a6ae8ada1c58190f2b84b2fe4fc10be4910ae36aa99c6adc1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0145_000-WYG.markers.yaml, hash: 'sha256:b024decef2b8fcf83ed742082fcb099a2b680c2af7f9529c6f94a221250c4ac0'}
+  - {seq: 1, role: markers, filename: assets/KR4d0145_001-WYG.markers.yaml, hash: 'sha256:ee58b28c8884f3172c2eadcd66d95d19a8df60573b136a32210eaf2d8ee75f1c'}
+  - {seq: 2, role: markers, filename: assets/KR4d0145_002-WYG.markers.yaml, hash: 'sha256:0b1253a309ad6df08853ef0ebff594a62238f8f27dd86d28ee4cb113624bd98e'}
+  - {seq: 3, role: markers, filename: assets/KR4d0145_003-WYG.markers.yaml, hash: 'sha256:ace06d8ab885489eda790c1ac6915e84d7c92f6aef28862509d907c00b3b5b7b'}
+  - {seq: 4, role: markers, filename: assets/KR4d0145_004-WYG.markers.yaml, hash: 'sha256:2dfe0e4a533de8dfdb411a6abb2571f2564d75c8d816f77dac83ff5fdd24e922'}
+  - {seq: 5, role: markers, filename: assets/KR4d0145_005-WYG.markers.yaml, hash: 'sha256:4b25c4e7f52f6478303bc1028eee0e84ef218ff260689a5a80d6ae1173d73893'}
+  - {seq: 6, role: markers, filename: assets/KR4d0145_006-WYG.markers.yaml, hash: 'sha256:d2196aee7eb88e1322636c7bf466e0b07a35f3326bbf0ce71b5f62dea36cf513'}
+  - {seq: 7, role: markers, filename: assets/KR4d0145_007-WYG.markers.yaml, hash: 'sha256:16c567cd82b5d3b62640743014fcabc4c944e1c70ebd6b7c667d158fba927eca'}
+  - {seq: 8, role: markers, filename: assets/KR4d0145_008-WYG.markers.yaml, hash: 'sha256:8b5f8d1bbe38f3a66a1a5cec8103b4d2adce143e6bc8f360135b289d9c200d47'}
+  - {seq: 9, role: markers, filename: assets/KR4d0145_009-WYG.markers.yaml, hash: 'sha256:5eefda848c6d7acddb2a514f6f16802e024cf146cf0b262c61ebf73daba9679e'}
+  - {seq: 10, role: markers, filename: assets/KR4d0145_010-WYG.markers.yaml, hash: 'sha256:e3036aa7e73dbf73af586d252915cc57b0eae661974e4063d262c550fc36612a'}
+  - {seq: 11, role: markers, filename: assets/KR4d0145_011-WYG.markers.yaml, hash: 'sha256:af3ed2b1bb02aec48fa026aec0f00267d1f3d7bd3a29fd0ff77a6434ec2cac7b'}
+  - {seq: 12, role: markers, filename: assets/KR4d0145_012-WYG.markers.yaml, hash: 'sha256:2605b82e86f331a2d1db2399858752e98622ebe56375790efe9fc315f83ac527'}
+  - {seq: 13, role: markers, filename: assets/KR4d0145_013-WYG.markers.yaml, hash: 'sha256:c46a0f396bc18594be0d01c5fad4227005c596b4b2684870472a583d061a5605'}
+  - {seq: 14, role: markers, filename: assets/KR4d0145_014-WYG.markers.yaml, hash: 'sha256:745ee67cde67631cc58a32549bc1fefda904bca341d1ca07d14f159ebe696260'}
+  - {seq: 15, role: markers, filename: assets/KR4d0145_015-WYG.markers.yaml, hash: 'sha256:c91769b2eb24abcf52ed197eaf90d8d91f5cd9b280b3fefa86267efa7539b868'}
+  - {seq: 16, role: markers, filename: assets/KR4d0145_016-WYG.markers.yaml, hash: 'sha256:cfd2eabaa35214395dff10b8b2874d496e4386dd9532f7444b476a1e11999dfc'}
+  - {seq: 17, role: markers, filename: assets/KR4d0145_017-WYG.markers.yaml, hash: 'sha256:6a45d6a752bdbe59886cf6cfad27db48bffb1d7f1fe8e811ec5efc92d16039f0'}
+  - {seq: 18, role: markers, filename: assets/KR4d0145_018-WYG.markers.yaml, hash: 'sha256:482c93256c4efa5599596ec60d2fb713df852f6bf210f118d824aa093588ee94'}
+  - {seq: 19, role: markers, filename: assets/KR4d0145_019-WYG.markers.yaml, hash: 'sha256:a890c17d7f7bfa6fc2b4a2fd3b317299b8670446da17dcc32d155c968727dd7c'}
+  - {seq: 20, role: markers, filename: assets/KR4d0145_020-WYG.markers.yaml, hash: 'sha256:aa9d55471ca83019d36d704a8256df179fa1b616c8768037ee8f90ccfaa0d637'}
+  - {seq: 21, role: markers, filename: assets/KR4d0145_021-WYG.markers.yaml, hash: 'sha256:ed55c249df2e1e7b1b7861fd16e34a34797f382d6a7c3c03c05b43474731b616'}
+  - {seq: 22, role: markers, filename: assets/KR4d0145_022-WYG.markers.yaml, hash: 'sha256:08ae9dd236e4e02dd91fc45a2c2de2677be35e1ed3357d63dbca6929a6688173'}
+  - {seq: 23, role: markers, filename: assets/KR4d0145_023-WYG.markers.yaml, hash: 'sha256:13df52cf00d455caa1fbb165a88d04cefaaf3fa96675cfd28c5f158eabb33173'}
+  - {seq: 24, role: markers, filename: assets/KR4d0145_024-WYG.markers.yaml, hash: 'sha256:9247edf8e40990f2c9aaf57becd95c4348c7483927f7e21d1aa808a56124bdd8'}
+  - {seq: 25, role: markers, filename: assets/KR4d0145_025-WYG.markers.yaml, hash: 'sha256:53d48d5ff2f2447f2deffa2206a52e93523254733f71fd2defcd17eb4611a7e7'}
+  - {seq: 26, role: markers, filename: assets/KR4d0145_026-WYG.markers.yaml, hash: 'sha256:e244f8fa56162642711cde18e21b09cbca17e73758381a7ba934be18048da6c3'}
+  - {seq: 27, role: markers, filename: assets/KR4d0145_027-WYG.markers.yaml, hash: 'sha256:e30461e81299dc5883ca8a0958df23a6fd56b19943bec926ac68e6aa4f58e3d1'}
+  - {seq: 28, role: markers, filename: assets/KR4d0145_028-WYG.markers.yaml, hash: 'sha256:dbf147836a3c24c5cdaf2a3a457cee12d47e267b7d5a2321b4a6f7e3a96583d5'}
+  - {seq: 29, role: markers, filename: assets/KR4d0145_029-WYG.markers.yaml, hash: 'sha256:201ef567ccf93ffec15c2146feda858aff595239c71c96368aa5bc46065af30e'}
+  - {seq: 30, role: markers, filename: assets/KR4d0145_030-WYG.markers.yaml, hash: 'sha256:495695fcce855545783443ad6b28d2885493d924031ae5c9f62b39855c8dc83e'}
+  - {seq: 32, role: markers, filename: assets/KR4d0145_032-WYG.markers.yaml, hash: 'sha256:6158c23c6fccf38de25b17d5c6e61f79940ab75a90c0b259fcf21e9ab7041581'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0145_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 960
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0145_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 7548
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0145_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 5470
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4d0145_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 4743
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4d0145_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 3070
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4d0145_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 5934
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4d0145_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 6593
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4d0145_WYG_007-1a
+    span:
+    - body
+    - 0
+    - 4398
+  label: juan 007
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4d0145_WYG_008-1a
+    span:
+    - body
+    - 0
+    - 5863
+  label: juan 008
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4d0145_WYG_009-1a
+    span:
+    - body
+    - 0
+    - 3511
+  label: juan 009
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4d0145_WYG_010-1a
+    span:
+    - body
+    - 0
+    - 4194
+  label: juan 010
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4d0145_WYG_011-1a
+    span:
+    - body
+    - 0
+    - 5704
+  label: juan 011
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR4d0145_WYG_012-1a
+    span:
+    - body
+    - 0
+    - 4018
+  label: juan 012
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR4d0145_WYG_013-1a
+    span:
+    - body
+    - 0
+    - 5393
+  label: juan 013
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR4d0145_WYG_014-1a
+    span:
+    - body
+    - 0
+    - 3361
+  label: juan 014
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR4d0145_WYG_015-1a
+    span:
+    - body
+    - 0
+    - 5076
+  label: juan 015
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR4d0145_WYG_016-1a
+    span:
+    - body
+    - 0
+    - 3843
+  label: juan 016
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR4d0145_WYG_017-1a
+    span:
+    - body
+    - 0
+    - 5465
+  label: juan 017
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR4d0145_WYG_018-1a
+    span:
+    - body
+    - 0
+    - 4891
+  label: juan 018
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR4d0145_WYG_019-1a
+    span:
+    - body
+    - 0
+    - 4482
+  label: juan 019
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR4d0145_WYG_020-1a
+    span:
+    - body
+    - 0
+    - 3980
+  label: juan 020
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR4d0145_WYG_021-1a
+    span:
+    - body
+    - 0
+    - 5824
+  label: juan 021
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR4d0145_WYG_022-1a
+    span:
+    - body
+    - 0
+    - 4196
+  label: juan 022
+  type: section
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR4d0145_WYG_023-1a
+    span:
+    - body
+    - 0
+    - 7883
+  label: juan 023
+  type: section
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR4d0145_WYG_024-1a
+    span:
+    - body
+    - 0
+    - 9300
+  label: juan 024
+  type: section
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR4d0145_WYG_025-1a
+    span:
+    - body
+    - 0
+    - 7418
+  label: juan 025
+  type: section
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR4d0145_WYG_026-1a
+    span:
+    - body
+    - 0
+    - 12120
+  label: juan 026
+  type: section
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR4d0145_WYG_027-1a
+    span:
+    - body
+    - 0
+    - 13219
+  label: juan 027
+  type: section
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR4d0145_WYG_028-1a
+    span:
+    - body
+    - 0
+    - 9566
+  label: juan 028
+  type: section
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR4d0145_WYG_029-1a
+    span:
+    - body
+    - 0
+    - 5161
+  label: juan 029
+  type: section
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR4d0145_WYG_030-1a
+    span:
+    - body
+    - 0
+    - 5400
+  label: juan 030
+  type: section
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR4d0145_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 187625
+  label: juan 032
+  type: section
+  level: 1
+hash: sha256:9a2fa447d3399a7ae1e9460dbff30cb3d15a77a159cfc6dce1666d01854327cb

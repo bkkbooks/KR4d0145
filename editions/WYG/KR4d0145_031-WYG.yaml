@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4d0145/WYG/v1/juan/31
+seq: 31
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 浮溪集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 10:11:50.784285'
+  source:
+    repository: kanripo
+    path: KR4d0145/KR4d0145_031.txt
+hash: sha256:17c88d8acb5bdee4d6ff79486adfed5277994ccc18a42bb807bda19f0d407ba3

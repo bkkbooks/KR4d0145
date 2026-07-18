@@ -82,6 +82,7 @@ markers:
   - {type: line-break, offset: 186, content: '', id: KR4d0145_SBCK_013-1b04}
   - {type: punctuation, offset: 198, content: (, id: KR4d0145_krp_013-bkkpn1}
   - {type: variant, offset: 198, length: 0, content: '', WYG: 案元珠之元宋}
+  - {type: voice, offset: 198, length: 12, name: note, id: n1}
   - {type: punctuation, offset: 204, content: /, id: KR4d0145_krp_013-bkkpn2}
   - {type: variant, offset: 204, length: 6, content: 案元珠之元宋, WYG: ''}
   - {type: punctuation, offset: 210, content: ), id: KR4d0145_krp_013-bkkpn3}
@@ -165,6 +166,7 @@ markers:
   - {type: line-break, offset: 483, content: '', id: KR4d0145_SBCK_013-2b01}
   - {type: punctuation, offset: 493, content: (, id: KR4d0145_krp_013-bkkpn4}
   - {type: variant, offset: 493, length: 0, content: '', WYG: 案李心傳繫年要録及選宋}
+  - {type: voice, offset: 493, length: 47, name: note, id: n2}
   - {type: substitution, offset: 497, original: 竝, replacement: 並, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16390}}
   - {type: punctuation, offset: 504, content: /, id: KR4d0145_krp_013-bkkpn5}
   - {type: variant, offset: 504, length: 23, content: 案李心傳繫年要録及選宋昌也惟永樂大典全載今仍之, WYG: ''}
@@ -1566,4 +1568,4 @@ markers:
 
       ', id: KR4d0145_krp_013-bkkkrnewl331}
   back: []
-hash: sha256:532e61d02a30e8ac4f9328f6ca648959739a98acab03b96bf17ff32542fa1b46
+hash: sha256:4e913e957f6a413bb343ed17f101a3b16aff8b991a0ab68c51d71d54b386a287

@@ -101,6 +101,7 @@ markers:
   - {type: indent, offset: 262, content: 　　, id: KR4d0145_krp_029-bkkind7}
   - {type: punctuation, offset: 269, content: (, id: KR4d0145_krp_029-bkkpn1}
   - {type: variant, offset: 269, length: 0, content: '', WYG: 只將春􅀈賞春晴東坡詩也}
+  - {type: voice, offset: 269, length: 21, name: note, id: n1}
   - {type: punctuation, offset: 279, content: /, id: KR4d0145_krp_029-bkkpn2}
   - {type: variant, offset: 279, length: 11, content: 只將春睡賞春晴東坡詩也, WYG: ''}
   - {type: punctuation, offset: 290, content: ), id: KR4d0145_krp_029-bkkpn3}
@@ -1399,6 +1400,7 @@ markers:
   - {type: line-break, offset: 4479, content: '', id: KR4d0145_SBCK_029-15a02}
   - {type: punctuation, offset: 4483, content: (, id: KR4d0145_krp_029-bkkpn4}
   - {type: variant, offset: 4483, length: 0, content: '', WYG: 蜀人以菌雜雞羊為腊寄逺號栮脯陽羨三}
+  - {type: voice, offset: 4483, length: 34, name: note, id: n2}
   - {type: substitution, offset: 4485, original: 蕈, replacement: 菌, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20176}}
   - {type: substitution, offset: 4499, original: 蕈, replacement: 菌, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20176}}
   - {type: punctuation, offset: 4500, content: /, id: KR4d0145_krp_029-bkkpn5}
@@ -1626,4 +1628,4 @@ markers:
 
       ', id: KR4d0145_krp_029-bkkkrnewl325}
   back: []
-hash: sha256:7681c1bd7406de4f2bc864136f822b65488b1d39af2abded80347518155ea810
+hash: sha256:6e1144749612f369fe092c6f5954aece9cceedf0e32f2897299adbc54f69844d

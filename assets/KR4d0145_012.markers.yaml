@@ -229,6 +229,7 @@ markers:
   - {type: substitution, offset: 751, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20745}}
   - {type: punctuation, offset: 753, content: (, id: KR4d0145_krp_012-bkkpn1}
   - {type: variant, offset: 753, length: 0, content: '', WYG: 案李心傳繫年要録建炎元年八}
+  - {type: voice, offset: 753, length: 235, name: note, id: n1}
   - {type: punctuation, offset: 766, content: /, id: KR4d0145_krp_012-bkkpn2}
   - {type: variant, offset: 766, length: 13, content: 案李心傳繫年要録建炎元年八, WYG: 令竊庇姻親等十數事上召禮部侍郎兼直學士朱勝}
   - {type: punctuation, offset: 779, content: ), id: KR4d0145_krp_012-bkkpn3}
@@ -1138,4 +1139,4 @@ markers:
 
       ', id: KR4d0145_krp_012-bkkkrnewl233}
   back: []
-hash: sha256:e0c6430af72485a606bdf91db79f031cefd39cb3df019ea4a0b3fa8dc77a2322
+hash: sha256:fbdb7a9cf944acac5cf25d923d9004c940c0d354260f88d09eda2c1396a62561

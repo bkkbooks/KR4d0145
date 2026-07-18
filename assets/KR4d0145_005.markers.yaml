@@ -244,6 +244,7 @@ markers:
   - {type: line-break, offset: 796, content: '', id: KR4d0145_SBCK_005-3a08}
   - {type: punctuation, offset: 796, content: (, id: KR4d0145_krp_005-bkkpn1}
   - {type: variant, offset: 796, length: 0, content: '', WYG: 案是表據宋史本傳當在知撫州後知徽州前紹}
+  - {type: voice, offset: 796, length: 38, name: note, id: n1}
   - {type: punctuation, offset: 815, content: /, id: KR4d0145_krp_005-bkkpn2}
   - {type: variant, offset: 815, length: 19, content: 案是表據宋史本傳當在知撫州後知徽州前紹, WYG: ''}
   - {type: punctuation, offset: 834, content: ), id: KR4d0145_krp_005-bkkpn3}
@@ -843,6 +844,7 @@ markers:
   - {type: indent, offset: 2928, content: 　　, id: KR4d0145_krp_005-bkkind19}
   - {type: punctuation, offset: 2934, content: (, id: KR4d0145_krp_005-bkkpn4}
   - {type: variant, offset: 2934, length: 0, content: '', WYG: 案宋史本傳不言藻曽知泉州知}
+  - {type: voice, offset: 2934, length: 47, name: note, id: n2}
   - {type: punctuation, offset: 2947, content: /, id: KR4d0145_krp_005-bkkpn5}
   - {type: variant, offset: 2947, length: 23, content: 案宋史本傳不言藻曽知泉州知諸語辨其先後類次于此, WYG: ''}
   - {type: punctuation, offset: 2960, content: ), id: KR4d0145_krp_005-bkkpn6}
@@ -1697,4 +1699,4 @@ markers:
 
       ', id: KR4d0145_krp_005-bkkkrnewl348}
   back: []
-hash: sha256:dc3bc1b97dcdf603cdb20833b041ea6496b4f436ab30992e7ed52a832c24e530
+hash: sha256:485b5af28a85a005d0379632b284037c99e5a3bae7ec0618b76f698cedcf0cd8

@@ -1586,6 +1586,7 @@ markers:
   - {type: substitution, offset: 5629, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20745}}
   - {type: punctuation, offset: 5631, content: (, id: KR4d0145_krp_011-bkkpn1}
   - {type: variant, offset: 5631, length: 0, content: '', WYG: 案此制凡選宋人四六者多錄之而標}
+  - {type: voice, offset: 5631, length: 61, name: note, id: n1}
   - {type: punctuation, offset: 5646, content: /, id: KR4d0145_krp_011-bkkpn2}
   - {type: variant, offset: 5646, length: 30, content: 案此制凡選宋人四六者多錄之而標篇對看竝足徴當日遣詞之工而非實, WYG: ''}
   - {type: substitution, offset: 5657, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
@@ -1609,4 +1610,4 @@ markers:
 
       ', id: KR4d0145_krp_011-bkkkrnewl336}
   back: []
-hash: sha256:767fa2b0219014e0c9a60e3261a4256575db3bded79da910d92f0881630bca07
+hash: sha256:4e8132f9b2432c6efc39500af76489d29da8493bbc3df6c05ccc39efc65e47fd

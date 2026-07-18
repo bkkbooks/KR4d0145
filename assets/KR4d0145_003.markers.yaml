@@ -411,6 +411,7 @@ markers:
   - {type: line-break, offset: 1389, content: '', id: KR4d0145_SBCK_003-5a04}
   - {type: punctuation, offset: 1399, content: (, id: KR4d0145_krp_003-bkkpn1}
   - {type: variant, offset: 1399, length: 0, content: '', WYG: 案此表當是靖康初藻為起}
+  - {type: voice, offset: 1399, length: 30, name: note, id: n1}
   - {type: substitution, offset: 1400, original: 舎, replacement: 舍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20673}}
   - {type: punctuation, offset: 1410, content: /, id: KR4d0145_krp_003-bkkpn2}
   - {type: variant, offset: 1410, length: 11, content: 案此表當是靖康初藻為起, WYG: 先後無攷}
@@ -1340,4 +1341,4 @@ markers:
 
       ', id: KR4d0145_krp_003-bkkkrnewl278}
   back: []
-hash: sha256:0f7afe284461139441cbc4edad07eb694909bca500d4b83d732ab6965ff51d73
+hash: sha256:bdea92005a0a5f85b9019288ec57d784354d672218c9d906cc90ddd14b2d10cd

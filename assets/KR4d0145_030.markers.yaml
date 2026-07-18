@@ -124,6 +124,7 @@ markers:
   - {type: indent, offset: 306, content: 　　, id: KR4d0145_krp_030-bkkind8}
   - {type: punctuation, offset: 313, content: (, id: KR4d0145_krp_030-bkkpn1}
   - {type: variant, offset: 313, length: 7, content: 淵明稚川為三也, WYG: ''}
+  - {type: voice, offset: 313, length: 15, name: note, id: n1}
   - {type: punctuation, offset: 320, content: /, id: KR4d0145_krp_030-bkkpn2}
   - {type: punctuation, offset: 328, content: ), id: KR4d0145_krp_030-bkkpn3}
   - {type: 'kr:newline', offset: 328, content: '
@@ -454,6 +455,7 @@ markers:
   - {type: indent, offset: 1493, content: 　　, id: KR4d0145_krp_030-bkkind16}
   - {type: punctuation, offset: 1496, content: (, id: KR4d0145_krp_030-bkkpn4}
   - {type: variant, offset: 1496, length: 0, content: '', WYG: 土人謂}
+  - {type: voice, offset: 1496, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 1499, content: /, id: KR4d0145_krp_030-bkkpn5}
   - {type: variant, offset: 1499, length: 3, content: 土人謂, WYG: ''}
   - {type: punctuation, offset: 1502, content: ), id: KR4d0145_krp_030-bkkpn6}
@@ -1432,6 +1434,7 @@ markers:
   - {type: indent, offset: 4798, content: 　　, id: KR4d0145_krp_030-bkkind43}
   - {type: punctuation, offset: 4807, content: (, id: KR4d0145_krp_030-bkkpn7}
   - {type: variant, offset: 4807, length: 1, content: 人, WYG: ''}
+  - {type: voice, offset: 4807, length: 3, name: note, id: n3}
   - {type: punctuation, offset: 4808, content: /, id: KR4d0145_krp_030-bkkpn8}
   - {type: punctuation, offset: 4810, content: ), id: KR4d0145_krp_030-bkkpn9}
   - {type: 'kr:newline', offset: 4810, content: '
@@ -1464,6 +1467,7 @@ markers:
   - {type: indent, offset: 4890, content: 　　, id: KR4d0145_krp_030-bkkind44}
   - {type: punctuation, offset: 4901, content: (, id: KR4d0145_krp_030-bkkpn10}
   - {type: variant, offset: 4901, length: 0, content: '', WYG: 子儔廷}
+  - {type: voice, offset: 4901, length: 6, name: note, id: n4}
   - {type: punctuation, offset: 4904, content: /, id: KR4d0145_krp_030-bkkpn11}
   - {type: variant, offset: 4904, length: 3, content: 子儔廷, WYG: ''}
   - {type: punctuation, offset: 4907, content: ), id: KR4d0145_krp_030-bkkpn12}
@@ -1546,6 +1550,7 @@ markers:
   - {type: page-break, offset: 5163, content: '', id: KR4d0145_WYG_030-19a, image: WYG1128/WYG1128-0313a.png}
   - {type: punctuation, offset: 5174, content: (, id: KR4d0145_krp_030-bkkpn13}
   - {type: variant, offset: 5174, length: 0, content: '', WYG: 朱勝非}
+  - {type: voice, offset: 5174, length: 6, name: note, id: n5}
   - {type: punctuation, offset: 5177, content: /, id: KR4d0145_krp_030-bkkpn14}
   - {type: variant, offset: 5177, length: 3, content: 朱勝非, WYG: ''}
   - {type: punctuation, offset: 5180, content: ), id: KR4d0145_krp_030-bkkpn15}
@@ -1616,4 +1621,4 @@ markers:
 
       ', id: KR4d0145_krp_030-bkkkrnewl333}
   back: []
-hash: sha256:ae3b71830ac74872d8054e7b2e6adf7df917448660a7b003e8de31d2f7336f3a
+hash: sha256:8a96effd1eeab494e549c3cb14572a73e0c98a7e37ffa215547100868c442782

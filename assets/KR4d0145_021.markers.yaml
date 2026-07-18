@@ -460,6 +460,7 @@ markers:
   - {type: punctuation, offset: 1259, content: (, id: KR4d0145_krp_021-bkkpn1}
   - {type: variant, offset: 1259, length: 0, content: '', WYG: 一云至即豐稔邦人所誇晚塗就}
   - {type: substitution, offset: 1259, original: 閒, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16567}}
+  - {type: voice, offset: 1259, length: 26, name: note, id: n1}
   - {type: substitution, offset: 1265, original: 畧, replacement: 略, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17299}}
   - {type: punctuation, offset: 1272, content: /, id: KR4d0145_krp_021-bkkpn2}
   - {type: variant, offset: 1272, length: 13, content: 一云至即豐稔邦人所誇晚塗就, WYG: ''}
@@ -1647,4 +1648,4 @@ markers:
 
       ', id: KR4d0145_krp_021-bkkkrnewl352}
   back: []
-hash: sha256:b2e6aaf11641530959f5183613330f7128a20796a36b8c1df483a22271532dde
+hash: sha256:47d2953d81597a4046afc57d4b1d5e7955559fad522a8994c7e12dc710e9a1b2

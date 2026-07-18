@@ -2352,6 +2352,7 @@ markers:
   - {type: substitution, offset: 9095, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16470}}
   - {type: punctuation, offset: 9097, content: (, id: KR4d0145_krp_028-bkkpn1}
   - {type: variant, offset: 9097, length: 3, content: 大夫作, WYG: ''}
+  - {type: voice, offset: 9097, length: 7, name: note, id: n1}
   - {type: punctuation, offset: 9100, content: /, id: KR4d0145_krp_028-bkkpn2}
   - {type: punctuation, offset: 9104, content: ), id: KR4d0145_krp_028-bkkpn3}
   - {type: 'kr:newline', offset: 9104, content: '
@@ -2486,4 +2487,4 @@ markers:
 
       ', id: KR4d0145_krp_028-bkkkrnewl532}
   back: []
-hash: sha256:e0e9ebbd579e0665dff76b03833b7d351e6dcc5f59a840ac25cc14d65ff87c8e
+hash: sha256:2ecab0b67c9a4af2d19455ccff0885f975cd28491beb336d76b0a64b126ade03

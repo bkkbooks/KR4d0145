@@ -49,7 +49,7 @@ assets:
   - {seq: 29, filename: KR4d0145_029-WYG.yaml, hash: 'sha256:c33f7e6b16c79d829ea2fc7e1df26cb1c4053acd7f71aa42c748c83d1f386b87'}
   - {seq: 30, filename: KR4d0145_030-WYG.yaml, hash: 'sha256:639dda31932a8a26e7b7ccfc0b10aaa7b7fe2ddfbd117b76340939e42321edbf'}
   - {seq: 31, filename: KR4d0145_031-WYG.yaml, hash: 'sha256:17c88d8acb5bdee4d6ff79486adfed5277994ccc18a42bb807bda19f0d407ba3'}
-  - {seq: 32, filename: KR4d0145_032-WYG.yaml, hash: 'sha256:6e9674ec0f70434a6ae8ada1c58190f2b84b2fe4fc10be4910ae36aa99c6adc1'}
+  - {seq: 32, filename: KR4d0145_032-WYG.yaml, hash: 'sha256:b9bc9f9f7935de4fabb822fe45e3b988fa428e791e389ed642c0858dc2eac47b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR4d0145_000-WYG.markers.yaml, hash: 'sha256:7c9ac321c000df22e0bbd0592e5299bb1e1842203d32a9c6ab9d5f4837e096f6'}
   - {seq: 1, role: markers, filename: assets/KR4d0145_001-WYG.markers.yaml, hash: 'sha256:ee58b28c8884f3172c2eadcd66d95d19a8df60573b136a32210eaf2d8ee75f1c'}
@@ -82,7 +82,7 @@ assets:
   - {seq: 28, role: markers, filename: assets/KR4d0145_028-WYG.markers.yaml, hash: 'sha256:fa35b97ae5d10552ddd981a0f88465a1384cf7392e4b4c68e23ed1ee899f32d0'}
   - {seq: 29, role: markers, filename: assets/KR4d0145_029-WYG.markers.yaml, hash: 'sha256:746ea3d93a3350c8106775140147e1757953e19c7c0549d490f151447ae4420c'}
   - {seq: 30, role: markers, filename: assets/KR4d0145_030-WYG.markers.yaml, hash: 'sha256:d5477adacb5dc91dc5b184dfe29e56b52bac6bdeaac6aac444aa0b4969d51648'}
-  - {seq: 32, role: markers, filename: assets/KR4d0145_032-WYG.markers.yaml, hash: 'sha256:7fdf9c2debdbabeef681227b9bcbafdd1264118880dc565857020a873a1daca7'}
+  - {seq: 32, role: markers, filename: assets/KR4d0145_032-WYG.markers.yaml, hash: 'sha256:27297f6d1a3e92d022473a35bbce50cab0f88a4f43f8a2a54f07685b243d06c6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -399,9 +399,9 @@ table_of_contents:
     marker_id: KR4d0145_WYG_000-1a
     span:
     - body
-    - 0
-    - 187625
+    - 649
+    - 188274
   label: juan 032
   type: section
   level: 1
-hash: sha256:7ba9bea6d7ec9811b8969846a4055d39381c19eaa58c4b08d2c610099e2030c4
+hash: sha256:6a2c663d5c94f37498240dbc3763508ce19d4c581012a5ccae196ac2b9b18240
